@@ -1,0 +1,17 @@
+# Konfigurasi rahasia (token Fonnte, nomor admin, kredensial DB)
+config/config.php
+
+# Log pesan WhatsApp
+logs/
+
+# File sistem & editor
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*.log
+
+# Dependency / tooling (jika suatu saat dipakai)
+vendor/
+node_modules/
+.env
